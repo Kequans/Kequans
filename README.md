@@ -19,10 +19,10 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://ghstats.dev/api/card?username=Kequans&theme=radical&hide_title=true&hide_border=true&show_icons=true"
-    alt="Kequan's GitHub Stats"
-  />
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api?username=Kequans&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kequans&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
