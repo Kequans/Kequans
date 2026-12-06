@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Kequan 👋</h1>
 
 <h3 align="center">
@@ -5,7 +6,8 @@
 </h3>
 
 <p align="center">
-  Building practical AI systems, exploring 3D vision, and creating useful open-source tools.
+  Exploring intelligent vision systems, bridging research and engineering,
+  and building useful open-source tools.
 </p>
 
 <p align="center">
@@ -27,21 +29,26 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Algorithm Engineer** interested in turning research ideas into practical and usable systems.
+I'm an **Algorithm Engineer** passionate about computer vision, 
+intelligent imaging, and practical AI systems.
 
-My work and interests mainly focus on **Computer Vision**, **3D Vision**, **Deep Learning** and **AI Engineering**.
+My interests span **3D Vision**, **Deep Learning**, 
+**Neural Rendering**, and **Multimodal AI**, with a focus on 
+turning research ideas into real-world applications.
 
-I'm especially interested in areas such as **3D Gaussian Splatting**, **Point Clouds**, **Object Detection** and **Neural Rendering**.
+Beyond algorithms, I enjoy building lightweight applications, 
+developer tools, and automation solutions across 
+**Windows**, **Linux**, and **macOS**.
 
-Beyond algorithm research, I also enjoy building lightweight tools and applications for **Linux**, **macOS** and everyday engineering workflows.
-
-> Maintain curiosity. Keep building.
+> Stay curious. Keep building. Make things useful.
 
 ---
 
 ### 🔬 Research Interests
 
-`Computer Vision` · `3D Vision` · `3D Gaussian Splatting` · `Point Cloud` · `Object Detection` · `Deep Learning` · `Neural Rendering`
+`Computer Vision` · `3D Vision` · `3D Gaussian Splatting` · 
+`Point Clouds` · `Object Detection` · `Neural Rendering` · 
+`Image & Video Processing` · `Multimodal AI`
 
 ---
 
@@ -49,18 +56,39 @@ Beyond algorithm research, I also enjoy building lightweight tools and applicati
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🎞️ [ShikuangViewer](https://github.com/Kequans/live-photo-viewer) — Motion Photo Viewer
+
+A lightweight, portable Windows viewer for Motion Photos captured
+by Huawei, HONOR, and other compatible smartphones.
+
+- Motion Photo playback with original audio
+- Unified browsing of photos, animations, and videos
+- Frame-by-frame navigation and variable-speed playback
+- Thumbnail navigation and customizable shortcuts
+- Portable single-file EXE, no installation required
+
+`C#` `WinForms` `AntdUI` `Media Foundation` `Windows`
+
+[Source Code](https://github.com/Kequans/live-photo-viewer)
+ ·
+[Download](https://github.com/Kequans/live-photo-viewer/releases)
+
+</td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
-#### [fail2ban-panel](https://github.com/Kequans/fail2ban-panel)
+#### 🛡️ [fail2ban-panel](https://github.com/Kequans/fail2ban-panel)
 
 A lightweight interactive management tool for Fail2Ban on Linux servers.
 
-**Focus**
-
-* Server security
-* Interactive management
-* Linux automation
-* Lightweight deployment
+- Server security
+- Interactive management
+- Linux automation
+- Lightweight deployment
 
 `Shell` `Linux` `Fail2Ban`
 
@@ -68,16 +96,14 @@ A lightweight interactive management tool for Fail2Ban on Linux servers.
 
 <td width="50%" valign="top">
 
-#### [LMFAN Detection Platform](https://github.com/Kequans/LMFAN-detection-based-on-Pyside6)
+#### 🛰️ [LMFAN Detection Platform](https://github.com/Kequans/LMFAN-detection-based-on-Pyside6)
 
 A multi-model SAR ship detection and visualization platform with a desktop GUI.
 
-**Focus**
-
-* Object Detection
-* SAR imagery
-* Multi-model inference
-* Visualization
+- SAR image analysis
+- Object detection
+- Multi-model inference
+- Visualized results
 
 `Python` `PySide6` `YOLO` `Computer Vision`
 
@@ -89,34 +115,40 @@ A multi-model SAR ship detection and visualization platform with a desktop GUI.
 
 ### 🧠 Tech Stack
 
-**AI / Computer Vision**
+**AI & Computer Vision**
 
 `Python` · `PyTorch` · `OpenCV` · `YOLO` · `Deep Learning`
 
-**3D / Graphics**
+**3D Vision & Graphics**
 
-`3D Vision` · `Point Cloud` · `3D Gaussian Splatting` · `Neural Rendering`
+`3D Gaussian Splatting` · `Point Clouds` · `Neural Rendering`
 
-**Engineering**
+**Imaging & Desktop Development**
 
-`Linux` · `Docker` · `Git` · `Shell` · `PySide6`
+`Image Processing` · `Video Processing` · `C#` · 
+`WinForms` · `PySide6`
+
+**Engineering & Infrastructure**
+
+`Linux` · `Windows` · `macOS` · `Docker` · `Git` · `Shell`
 
 ---
 
 ### 🌱 Currently Exploring
 
-* 3D Gaussian Splatting
-* Neural Rendering
-* Point Cloud Processing
-* Multimodal AI
-* AI Agents
-* Efficient AI Systems
+- 3D Gaussian Splatting & Neural Rendering
+- Intelligent Image & Video Processing
+- Multimodal AI & Vision-Language Models
+- Efficient Model Inference & AI Deployment
+- AI Agents & Developer Workflows
+- Lightweight Cross-platform Applications
 
 ---
 
-### ✍️ Writing
+### ✍️ Writing & Sharing
 
-I write about **AI research, computer vision, 3D vision, engineering experiments, Linux, macOS and things I build**.
+I write about AI research, computer vision, engineering experiments,
+system configuration, and the projects I build.
 
 <p>
   📝 <a href="https://blog.skqzi.com"><b>Personal Blog</b></a>
@@ -127,5 +159,5 @@ I write about **AI research, computer vision, 3D vision, engineering experiments
 ---
 
 <p align="center">
-  <i>Stay curious. Build things that are useful.</i>
+  <i>Explore deeply. Build thoughtfully. Share openly.</i>
 </p>
